@@ -6,7 +6,7 @@ I’m an MCA student at BVIMIT, Navi Mumbai. I build backend services with Java,
 
 [**Port Preflight**](https://github.com/SuhebMalik/port-preflight) checks service ports and client URLs before a local stack starts. A web app can point to an old API port even when both servers start successfully. The tool shows which setting to change. It also checks Spring Boot properties, Docker Compose port mappings and local HTTP health endpoints.
 
-[Try the chat example](https://github.com/SuhebMalik/port-preflight/tree/main/examples/chat) · [Spring Boot example](https://github.com/SuhebMalik/port-preflight/tree/main/examples/spring) · [Tests](https://github.com/SuhebMalik/port-preflight/tree/main/test)
+**[Try the five-minute challenge](https://github.com/SuhebMalik/port-preflight/issues/1)** · [Try the chat example](https://github.com/SuhebMalik/port-preflight/tree/main/examples/chat) · [Spring Boot example](https://github.com/SuhebMalik/port-preflight/tree/main/examples/spring) · [Tests](https://github.com/SuhebMalik/port-preflight/tree/main/test)
 
 ## Projects from my MCA
 
@@ -17,4 +17,4 @@ I’m an MCA student at BVIMIT, Navi Mumbai. I build backend services with Java,
 
 I’m looking for Java backend and software development internships in Mumbai and Navi Mumbai. You can find me on [LinkedIn](https://www.linkedin.com/in/mahmadsuheb/).
 
-If you try Port Preflight on your own stack, [tell me what it missed](https://github.com/SuhebMalik/port-preflight/issues/new). A small example with made-up values is enough.
+Can you fix two stale URLs using only the CLI output? [Share what worked and what got in the way](https://github.com/SuhebMalik/port-preflight/issues/1). The sample runs locally on Node.js 22+ without installing dependencies.
